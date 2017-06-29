@@ -19,3 +19,5 @@
 **Cambodia/ Phnom Pehn** - There is currently a “Naga Insurrection” attempting to restore the “Naga Kingdom” in Cambodia, which has met with limited success. **(Civil war event and or resistance in province )**
 
 **Syria** - Alliance for Allah Insurgents in East Anatolia
+
+**Wastelands-** Chicago, SOX, Kashmir, 
