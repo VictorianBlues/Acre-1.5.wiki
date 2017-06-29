@@ -20,6 +20,8 @@
 
 **Syria** - Alliance for Allah Insurgents in East Anatolia
 
-**Algonkian-Manitou Concul-** (Political strife causes the Manitou Council to break free from the Algonkian Council)
+**Algonkian-Manitou Concol-** (Political strife causes the Manitou Council to break free from the Algonkian Council)
+
+**Israel** - Some areas of Israel are still too polluted from the Libyan chemical weapons attack of 2004 to be livable. Since the costs for cleaning up the residues are too high the government simply evacuated and barricaded off the areas. Tests show that most of the areas will be safe to live in again by 2075. [2]
 
 **Wastelands-** Chicago, SOX, Kashmir, 
