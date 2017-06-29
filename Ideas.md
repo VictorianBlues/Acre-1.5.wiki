@@ -20,4 +20,6 @@
 
 **Syria** - Alliance for Allah Insurgents in East Anatolia
 
+**Algonkian-Manitou Concul-** (Political strife causes the Manitou Council to break free from the Algonkian Council)
+
 **Wastelands-** Chicago, SOX, Kashmir, 
