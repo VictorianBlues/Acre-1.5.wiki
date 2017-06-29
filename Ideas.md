@@ -6,4 +6,6 @@
 
 **Hainan-** The island Of Hainan has declared strict neutrality and is a military free zone, defended by only a small but capable militia. This is backed by a white Oriental dragon named Bai Zhenzhu as she was later identified. All of the surrounding countries have respected the declaration of neutrality. **(Focus Tree Idea: Abandon neutrality or stay)**
 
-**Arabia** - Saudi Arabia's last king, Kalim Ibn Sa'ud, ensured militaries of Bahrain and Kuwait were destroyed by military action of Israel during the Great Jihad in order to ensure extension of his own power. **(Starting modifier - Decreased recruit-able population, can get fixed with focus tree)**
+**Arabia** - Saudi Arabia's last king, Kalim Ibn Sa'ud, ensured militaries of Bahrain and Kuwait were destroyed by military action of Israel during the Great Jihad in order to ensure extension of his own power. **(National Spirit - Decreased recruit-able population, can get fixed with focus tree)**
+
+**Shanghai** - The Free city of Shanghai is once again a pirate port. The city and its harbor are considered neutral ground by the local pirate and privateer crews. Presumably, the Triads, especially Lung's Red Dragons, have a hand in local underworld politics. **(National Spirit - Run by pirates)**
