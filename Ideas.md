@@ -9,3 +9,5 @@
 **Arabia** - Saudi Arabia's last king, Kalim Ibn Sa'ud, ensured militaries of Bahrain and Kuwait were destroyed by military action of Israel during the Great Jihad in order to ensure extension of his own power. **(National Spirit - Decreased recruit-able population, can get fixed with focus tree)**
 
 **Shanghai** - The Free city of Shanghai is once again a pirate port. The city and its harbor are considered neutral ground by the local pirate and privateer crews. Presumably, the Triads, especially Lung's Red Dragons, have a hand in local underworld politics. **(National Spirit - Run by pirates)**
+
+**Asamando** - November 25, 2074 – Thema Laula dies and her daughter Rani Laula inherits the throne. **(Event)**
