@@ -13,3 +13,5 @@
 **Asamando** - November 25, 2074 – Thema Laula dies and her daughter Rani Laula inherits the throne. **(Event)**
 
 **Baule-** **(Focus Tree Idea: Reclaim the Ivory Coast)**
+
+Greece - (Focus tree about the legend of Atlantis and trying to find it)
