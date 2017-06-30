@@ -22,6 +22,7 @@
 
 **Algonkian-Manitou Concol-** (Political strife causes the Manitou Council to break free from the Algonkian Council)
 
-**Israel** - Some areas of Israel are still too polluted from the Libyan chemical weapons attack of 2004 to be livable. Since the costs for cleaning up the residues are too high the government simply evacuated and barricaded off the areas. Tests show that most of the areas will be safe to live in again by 2075. [2]
+**Israel** - Some areas of Israel are still too polluted from the Libyan chemical weapons attack of 2004 to be livable. Since the costs for cleaning up the residues are too high the government simply evacuated and barricaded off the areas. Tests show that most of the areas will be safe to live in again by 2075. **(Event and or focus)**
+- Palestine became independent on January 1, 2065. **(Event)**
 
 **Wastelands-** Chicago, SOX, Kashmir, 
