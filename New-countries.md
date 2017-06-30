@@ -17,3 +17,8 @@ Hanoi
 Phnom Pehn (Cambodia?)
 
 Vientiane
+
+**Pacific Island Nations**
+Melanesian Coalition
+Free Tahitian League of Polynesia
+Nauru Protectorate
