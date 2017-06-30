@@ -27,4 +27,5 @@
 
 Thailand- The dawn of the twenty-first century began badly for the region, as VITAS, natural disasters and many wars ravaged southern Asia. When King Rama XII died with no heir, the military junta took control (with help from mostly Japanese corporate interest). Thailand  eventually recovered from the internal strife and natural disasters, but at the cost of great metahuman life. The country gained a lot of territory from neighbouring Cambodia and Laos but lost the entire Pattani region to Muslim separatists that had been fighting a long war for control of the region. 
 
+Ningxia - Desertification from Desert shamans and spirits
 **Wastelands-** Chicago, SOX, Kashmir, Scotland
