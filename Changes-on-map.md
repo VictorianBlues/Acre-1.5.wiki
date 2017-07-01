@@ -14,3 +14,9 @@ Taiwan- Split Zhejiang between Taiwan and Canton
 **Tsimshian** - After losing a great deal of territory in 2029 to Tir Tairngire the Salish-Shidhe lost no time in effectively making it a Salish protectorate.
 ## Names
 **Portland** -> Cara'Sir (Sperethiel)
+
+###Technical Changes
+
+ - Kamchatka Peninsula is now a island; made up by a single state mechanically
+ - Each German State that makes up the AGS is its own state mechanically
+ - 
