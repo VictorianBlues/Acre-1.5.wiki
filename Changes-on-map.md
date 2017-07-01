@@ -2,6 +2,6 @@ Romania - Neighbouring Ukraine annexes the northern third of the country, includ
 
 Taiwan- Split Zhejiang between Taiwan and Canton
 
-Name changes - Portland, AKA Cara'Sir (Sperethiel)
-
 C.S.A - Split Oklahoma on a straight line from arkansas to The square of texas
+
+Name changes - Portland, AKA Cara'Sir (Sperethiel)
