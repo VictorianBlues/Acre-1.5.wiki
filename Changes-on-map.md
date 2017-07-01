@@ -11,4 +11,4 @@ Taiwan- Split Zhejiang between Taiwan and Canton
 
 **Transcaucasian Federation** - Constitutes the territory that used to be Armenia, Azerbaijan and Georgia.
 ## Names
-Portland, AKA Cara'Sir (Sperethiel)
+**Portland** > Cara'Sir (Sperethiel)
