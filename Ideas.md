@@ -20,14 +20,12 @@
 
 **Cambodia/ Phnom Pehn** - There is currently a “Naga Insurrection” attempting to restore the “Naga Kingdom” in Cambodia, which has met with limited success. **(Civil war event and or resistance in province )**
 
-**Syria** - Alliance for Allah Insurgents in East Anatolia
+**Syria** - Alliance for Allah Insurgents in East Anatolia **(Resistance nation spirit)**
 
 **Algonkian-Manitou Concol-** (Political strife causes the Manitou Council to break free from the Algonkian Council)
 
 **Israel** - Some areas of Israel are still too polluted from the Libyan chemical weapons attack of 2004 to be livable. Since the costs for cleaning up the residues are too high the government simply evacuated and barricaded off the areas. Tests show that most of the areas will be safe to live in again by 2075. **(Event and or focus)**
 - Palestine became independent on January 1, 2065. **(Event)**
-
-**Thailand**- The dawn of the twenty-first century began badly for the region, as VITAS, natural disasters and many wars ravaged southern Asia. When King Rama XII died with no heir, the military junta took control (with help from mostly Japanese corporate interest). Thailand  eventually recovered from the internal strife and natural disasters, but at the cost of great metahuman life. The country gained a lot of territory from neighbouring Cambodia and Laos but lost the entire Pattani region to Muslim separatists that had been fighting a long war for control of the region. 
 
 **Ningxia** - (Desertification from Desert shamans and spirits)
 
