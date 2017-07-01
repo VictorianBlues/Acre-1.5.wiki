@@ -12,6 +12,8 @@ Taiwan- Split Zhejiang between Taiwan and Canton
 **Transcaucasian Federation** - Constitutes the territory that used to be Armenia, Azerbaijan and Georgia.
 
 **Tsimshian** - After losing a great deal of territory in 2029 to Tir Tairngire the Salish-Shidhe lost no time in effectively making it a Salish protectorate.
+
+**Aztlan** - invades Texas, capturing the cities of Austin and San Antonio.
 ## Names
 **Portland** -> Cara'Sir (Sperethiel)
 
