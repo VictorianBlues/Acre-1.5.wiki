@@ -1,0 +1,1 @@
+![](http://www.catalystgamelabs.com/wordpress/wp-content/uploads/2012/12/Shadowrun-5-Logo.png?x39904)
