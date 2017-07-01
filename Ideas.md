@@ -34,4 +34,5 @@ Ningxia - Desertification from Desert shamans and spirits
 Give Anarchist countries no cores on their land and a focus tree to pick someone to organize them
 
 Make the great wall of china either forts or a focus tree to make forst if those countries repair it
-**Wastelands-** Chicago, SOX, Kashmir, Scotland
+
+**Wastelands-** Chicago, SOX, Kashmir, Scotland, Tai-Hei Mountain Range
