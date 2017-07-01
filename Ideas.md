@@ -33,6 +33,8 @@
 
 **Pueblo** -   Sometime between 2064 and 2069, Protector-General Saito was overthrown through the combined efforts of Ares Macrotechnology and Mothers of Metahumans. Following his downfall, the Protectorate once again became the California Free State. However, during that same period the Pueblo Corporate Council expanded its possession of the state north into the Central Valley. **(Event)**
 
+**Indonesia-** Indonesia is a failed state under a provisional government. Their focus tree and events will focus on rebuilding the government and taking back the rest of Indonesia.
+
 ## Ideas
 
 **Wastelands-** Chicago, SOX, Kashmir, Scotland, Tai-Hei Mountain Range
