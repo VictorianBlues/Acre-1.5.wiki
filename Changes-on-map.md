@@ -15,7 +15,7 @@ Taiwan- Split Zhejiang between Taiwan and Canton
 ## Names
 **Portland** -> Cara'Sir (Sperethiel)
 
-###Technical Changes
+### Technical Changes
 
  - Kamchatka Peninsula is now a island; made up by a single state mechanically
  - Each German State that makes up the AGS is its own state mechanically
