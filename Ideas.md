@@ -35,6 +35,6 @@ Give Anarchist countries no cores on their land and a focus tree to pick someone
 
 Make the great wall of china either forts or a focus tree to make forst if those countries repair it
 
-**Pueblo - (Event) **Sometime between 2064 and 2069, Protector-General Saito was overthrown through the combined efforts of Ares Macrotechnology and Mothers of Metahumans. Following his downfall, the Protectorate once again became the California Free State. However, during that same period the Pueblo Corporate Council expanded its possession of the state north into the Central Valley
+**Pueblo - (Event) ** Sometime between 2064 and 2069, Protector-General Saito was overthrown through the combined efforts of Ares Macrotechnology and Mothers of Metahumans. Following his downfall, the Protectorate once again became the California Free State. However, during that same period the Pueblo Corporate Council expanded its possession of the state north into the Central Valley
 
 **Wastelands-** Chicago, SOX, Kashmir, Scotland, Tai-Hei Mountain Range
