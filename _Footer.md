@@ -1,1 +1,1 @@
-![](http://www.catalystgamelabs.com/wordpress/wp-content/uploads/2012/12/Shadowrun-5-Logo.png?x39904)
+![](https://cdn.discordapp.com/attachments/237034483377897472/330571944237989889/HEarts_of_shadow_run.png)
