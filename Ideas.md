@@ -27,12 +27,14 @@
 
 Thailand- The dawn of the twenty-first century began badly for the region, as VITAS, natural disasters and many wars ravaged southern Asia. When King Rama XII died with no heir, the military junta took control (with help from mostly Japanese corporate interest). Thailand  eventually recovered from the internal strife and natural disasters, but at the cost of great metahuman life. The country gained a lot of territory from neighbouring Cambodia and Laos but lost the entire Pattani region to Muslim separatists that had been fighting a long war for control of the region. 
 
-Ningxia - Desertification from Desert shamans and spirits
+**Ningxia** - (Desertification from Desert shamans and spirits)
 
 **Henan-** (Took over Shanxi in 2062)
 
 Give Anarchist countries no cores on their land and a focus tree to pick someone to organize them
 
 Make the great wall of china either forts or a focus tree to make forst if those countries repair it
+
+**Pueblo - (Event) **Sometime between 2064 and 2069, Protector-General Saito was overthrown through the combined efforts of Ares Macrotechnology and Mothers of Metahumans. Following his downfall, the Protectorate once again became the California Free State. However, during that same period the Pueblo Corporate Council expanded its possession of the state north into the Central Valley
 
 **Wastelands-** Chicago, SOX, Kashmir, Scotland, Tai-Hei Mountain Range
