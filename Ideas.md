@@ -35,6 +35,7 @@
 
 **Indonesia-** Indonesia is a failed state under a provisional government. Their focus tree and events will focus on rebuilding the government and taking back the rest of Indonesia.
 
+**(Event)** In 2036, Lofwyr accepts a seat on Tir Tairngire's Council of Princes, a position that he kept until June 2062.
 ## Ideas
 
 **Wastelands-** Chicago, SOX, Kashmir, Scotland, Tai-Hei Mountain Range
