@@ -1,3 +1,5 @@
+#Country Focuses/events/National spirit
+
 **Iran-** Afghanistan is the cesspool of Asia. Each city is controlled by its own warlord. The capital city Kabul is run by the Mafia which seems to be taking orders from Saeder-Krupp. **(Event-Warlord troubles)**
 
 **Algerian Theocracy-** A Note on Algerian Ethnic Groups: almost all Algerians are Berber in origin, not Arab; the minority who identify themselves as Berber live mostly in the mountainous region of Kabylie east of Algeirs; the Berbers are also Muslim but identify with their Berber rather than Arab cultural heritage; Berbers have long agitated, sometimes violently, for autonomy; the government is unlikely to grant autonomy but has offered to begin sponsoring teaching Berber language in schools. **(Focus-Autonomy for Berbers)**
@@ -25,16 +27,18 @@
 **Israel** - Some areas of Israel are still too polluted from the Libyan chemical weapons attack of 2004 to be livable. Since the costs for cleaning up the residues are too high the government simply evacuated and barricaded off the areas. Tests show that most of the areas will be safe to live in again by 2075. **(Event and or focus)**
 - Palestine became independent on January 1, 2065. **(Event)**
 
-Thailand- The dawn of the twenty-first century began badly for the region, as VITAS, natural disasters and many wars ravaged southern Asia. When King Rama XII died with no heir, the military junta took control (with help from mostly Japanese corporate interest). Thailand  eventually recovered from the internal strife and natural disasters, but at the cost of great metahuman life. The country gained a lot of territory from neighbouring Cambodia and Laos but lost the entire Pattani region to Muslim separatists that had been fighting a long war for control of the region. 
+**Thailand**- The dawn of the twenty-first century began badly for the region, as VITAS, natural disasters and many wars ravaged southern Asia. When King Rama XII died with no heir, the military junta took control (with help from mostly Japanese corporate interest). Thailand  eventually recovered from the internal strife and natural disasters, but at the cost of great metahuman life. The country gained a lot of territory from neighbouring Cambodia and Laos but lost the entire Pattani region to Muslim separatists that had been fighting a long war for control of the region. 
 
 **Ningxia** - (Desertification from Desert shamans and spirits)
 
 **Henan-** (Took over Shanxi in 2062)
 
-Give Anarchist countries no cores on their land and a focus tree to pick someone to organize them
-
-Make the great wall of china either forts or a focus tree to make forst if those countries repair it
-
 **Pueblo** -   Sometime between 2064 and 2069, Protector-General Saito was overthrown through the combined efforts of Ares Macrotechnology and Mothers of Metahumans. Following his downfall, the Protectorate once again became the California Free State. However, during that same period the Pueblo Corporate Council expanded its possession of the state north into the Central Valley. **(Event)**
 
+## Ideas
+
 **Wastelands-** Chicago, SOX, Kashmir, Scotland, Tai-Hei Mountain Range
+
+Give Anarchist countries no cores on their land and a focus tree to pick someone to organize them
+
+Make the great wall of china either forts or a focus tree to make first if those countries repair it
