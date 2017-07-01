@@ -1,7 +1,7 @@
 # Country Focuses/events/National spirit
 
 **Iran-** Afghanistan is the cesspool of Asia. Each city is controlled by its own warlord. The capital city Kabul is run by the Mafia which seems to be taking orders from Saeder-Krupp. **(Event-Warlord troubles)**
-
+---
 **Algerian Theocracy-** A Note on Algerian Ethnic Groups: almost all Algerians are Berber in origin, not Arab; the minority who identify themselves as Berber live mostly in the mountainous region of Kabylie east of Algeirs; the Berbers are also Muslim but identify with their Berber rather than Arab cultural heritage; Berbers have long agitated, sometimes violently, for autonomy; the government is unlikely to grant autonomy but has offered to begin sponsoring teaching Berber language in schools. **(Focus-Autonomy for Berbers)**
 
 **Berlin-** The anarchist rule lasted til 2055 when joint corporate forces, acting on orders of the German government, invaded the city and, after weeks of fighting, forced the surviving anarchists to retreat to the eastern part of the city that was later walled off. Anarchists and corporations signed a truce in 2060 and Berlin was separated into the small anarchist east (surrounded by walls and heavily guarded by corporate forces) and the large corporate west (divided into sectors each controlled by a corporation. **(Focus Tree Idea: Government struggle between corporatism and anarchy)**
