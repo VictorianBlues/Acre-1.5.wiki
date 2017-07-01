@@ -39,6 +39,9 @@
 
 **(Event)** In 2036, Lofwyr accepts a seat on Tir Tairngire's Council of Princes, a position that he kept until June 2062.
 
+**(Event)** 2064 Cyberdecks are obsolete, so "deckers" have once again become "hackers". In addition, the otaku of previous versions (deckers who did not need decks to access the Matrix) have metamorphed into technomancers, who have an innate connection to the Matrix and are capable of entering into a wireless network with no special equipment.
+
+**(Event)** In 2075 the Matrix was again modified by megacorporations, renewing the need for cyberdecks. Very quickly Hackers returned to being deckers.
 ## Ideas
 
 **Wastelands-** Chicago, SOX, Kashmir, Scotland, Tai-Hei Mountain Range
