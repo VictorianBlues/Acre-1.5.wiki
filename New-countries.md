@@ -18,7 +18,7 @@ Phnom Pehn (Cambodia?)
 
 Vientiane
 
-**Pacific Island Nations**
+**Pacific Island Nations:**
 
 Melanesian Coalition
 
