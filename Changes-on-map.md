@@ -1,4 +1,7 @@
 # Borders
+**Italy** - Capital is San Marino
+
+**Iran** - Capital is Esfahan
 
 **Romania** - Neighbouring Ukraine annexes the northern third of the country, including most of the Transylvania region, and declares it a protectorate. 2033
 
