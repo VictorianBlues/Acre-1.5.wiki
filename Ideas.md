@@ -32,4 +32,6 @@ Ningxia - Desertification from Desert shamans and spirits
 **Henan-** (Took over Shanxi in 2062)
 
 Give Anarchist countries no cores on their land and a focus tree to pick someone to organize them
+
+Make the great wall of china either forts or a focus tree to make forst if those countries repair it
 **Wastelands-** Chicago, SOX, Kashmir, Scotland
