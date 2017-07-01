@@ -10,5 +10,7 @@ Taiwan- Split Zhejiang between Taiwan and Canton
 **Pueblo Corporate Council** - forces occupy Los Angeles
 
 **Transcaucasian Federation** - Constitutes the territory that used to be Armenia, Azerbaijan and Georgia.
+
+**Tsimshian** - After losing a great deal of territory in 2029 to Tir Tairngire the Salish-Shidhe lost no time in effectively making it a Salish protectorate.
 ## Names
 **Portland** -> Cara'Sir (Sperethiel)
