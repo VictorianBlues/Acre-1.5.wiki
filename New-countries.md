@@ -1,8 +1,8 @@
 **German Countries in a faction :**
 
-Black Forest Troll Kingdom- State ID 50
+Black Forest Troll Kingdom- State ID 50 (Added)
 
-Berlin/ East Berlin? 
+Berlin/ East Berlin? (Scrapped, Technically)
 
 **African Tribes in a faction :**
 
