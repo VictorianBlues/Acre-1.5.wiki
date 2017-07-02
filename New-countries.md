@@ -33,3 +33,7 @@ Melanesian Coalition
 Free Tahitian League of Polynesia
 
 Nauru Protectorate
+
+**India**
+
+Khalistan
