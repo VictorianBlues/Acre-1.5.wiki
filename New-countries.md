@@ -6,6 +6,8 @@ Berlin/ East Berlin? (Scrapped, Technically)
 
 Małopolska Free Trade Zone (May just be an autonomous region in Poland)
 
+Carpathian Enclave(?) (Ruled by the dragon "Całożerca")
+
 **African Tribes in a faction :**
 
 **South East Asia War Zone :**
