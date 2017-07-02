@@ -37,6 +37,9 @@
 
 **Ningxia** - In 2064, there were reports of large areas of the northern provinces undergoing accelerated desertification and unusual background count. Local rumor blames the huangren (desert people), individuals seen wandering the once-fertile wastes. These huangren are protected by disfigured desert spirits which attack any who approach them, which feeds speculation that they are toxic desert shamans. **(Event)**
 
+**Poland-** Częstochowa is under the control of the Providence Corp. (This could be represented by a country modifier)
+## Events:
+
 **(Event)** In 2062, the Emperor of Japan rescinded the Yomi Island Decree, and the Huk liberated the island to begin their revolution in the Philippines, freeing thousands of metahumans. The Huk resistance established their base on Yomi Island, both as a practical and a symbolic gesture.
 
 **(Event)** In 2036, Lofwyr accepts a seat on Tir Tairngire's Council of Princes, a position that he kept until June 2062.
@@ -50,7 +53,7 @@
 **(Event)** 2064: The Canton Confederation grants permission to Wuxing to conduct undersea exploration offshore from the Paracel Islands. While there, Wuxing discovers that Shiawase is present conducting undersea mining of manganese nodules, with rights granted from Vietnam. Wuxing files a grievance in Admiralty Court. The Confederation deploys warships into the area as a show of intimidation against Shiawase and the Vietnamese.
 
 **(Event)** Daiatsu, Inc.  a global specialist in hydraulic systems and heavy industrial machinery, headquartered in Osaka, Japan. Well known for mining and land-clearance heavy machinery. Sued in 2060's for a deadly landslide in Indonesia caused by negligent earthworks operations.
-## Ideas
+### Ideas:
 
  - Give Anarchist countries no cores on their land and a focus tree to pick someone to organize them
 
