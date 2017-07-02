@@ -44,6 +44,8 @@
 **(Event)** In 2075 the Matrix was again modified by megacorporations, renewing the need for cyberdecks. Very quickly Hackers returned to being deckers.
 
 **(Event)** Amazonia will be the host of the 2064 World Cup.
+
+**(Event)** 2064: The Canton Confederation grants permission to Wuxing to conduct undersea exploration offshore from the Paracel Islands. While there, Wuxing discovers that Shiawase is present conducting undersea mining of manganese nodules, with rights granted from Vietnam. Wuxing files a grievance in Admiralty Court. The Confederation deploys warships into the area as a show of intimidation against Shiawase and the Vietnamese.
 ## Ideas
 
 **Wastelands-** Chicago, SOX, Kashmir, Scotland, Tai-Hei Mountain Range
