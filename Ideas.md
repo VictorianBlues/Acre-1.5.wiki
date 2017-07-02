@@ -40,6 +40,8 @@
 **Poland-** Częstochowa is under the control of the Providence Corp. (This could be represented by a country modifier) Ghosts in Oświęcim can occasionally break free from the town's protective barrier (Represented by unrest?)
         
     - Starting Scenario - 2062 - Poland is a puppet of Russia and is in civil war against the Free Republic of Poland
+
+**Quebec-** Quebec Unite is an organization that seeks to unite with UCAS. (Could be a focus tree) "Awakening of the Bear" is a open border movement that freed Quebec from isolation in 2062. (Could be a country modifier)
 ## Events:
 
 **(Event)** In 2062, the Emperor of Japan rescinded the Yomi Island Decree, and the Huk liberated the island to begin their revolution in the Philippines, freeing thousands of metahumans. The Huk resistance established their base on Yomi Island, both as a practical and a symbolic gesture.
