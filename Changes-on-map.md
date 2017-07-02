@@ -3,7 +3,9 @@
 
 **Iran** - Capital is Esfahan
 
-**Henan **- Capital	Xi'an
+**Henan ** - Capital is Xi'an
+
+**Korea** - The Seoul-Incheon Megaplex (SIM) is the capital of Korea with about 30 million inhabitants.
 
 **Romania** - Neighbouring Ukraine annexes the northern third of the country, including most of the Transylvania region, and declares it a protectorate. 2033
 
