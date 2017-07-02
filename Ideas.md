@@ -38,7 +38,8 @@
 **Ningxia** - In 2064, there were reports of large areas of the northern provinces undergoing accelerated desertification and unusual background count. Local rumor blames the huangren (desert people), individuals seen wandering the once-fertile wastes. These huangren are protected by disfigured desert spirits which attack any who approach them, which feeds speculation that they are toxic desert shamans. **(Event)**
 
 **Poland-** Częstochowa is under the control of the Providence Corp. (This could be represented by a country modifier) Ghosts in Oświęcim can occasionally break free from the town's protective barrier (Represented by unrest?)
-        - Starting Scenario - 2062 - Poland is a puppet of Russia and is in civil war against the Free Republic of Poland
+        
+    - Starting Scenario - 2062 - Poland is a puppet of Russia and is in civil war against the Free Republic of Poland
 ## Events:
 
 **(Event)** In 2062, the Emperor of Japan rescinded the Yomi Island Decree, and the Huk liberated the island to begin their revolution in the Philippines, freeing thousands of metahumans. The Huk resistance established their base on Yomi Island, both as a practical and a symbolic gesture.
