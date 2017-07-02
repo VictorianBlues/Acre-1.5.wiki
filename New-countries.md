@@ -12,6 +12,8 @@ Free Republic of Poland (Located in Lower Silesia; in civil war with Poland)
 
 Carpathian Enclave(?) (Ruled by the dragon "Całożerca")
 
+Corsica
+
 **South East Asia War Zone :**
 
 Burma
@@ -57,3 +59,25 @@ Lebanon (Conquered by Syria in 2063?)
 Afghanistan
 
 Commonwealth of Turkestan (Added; Replaced Kazakhstan)
+
+**Africa:**
+
+Kenya
+
+Sheba (Independent in the 2070s)
+
+Kingdoms of Nigeria (A Faction of many smaller countries)
+
+Angola
+
+Kingdom of Benin
+
+Mali-Faso
+
+Baatonum
+
+Mauritania
+
+Anyi Territories
+
+(The Rest of Africa is part of the Congo and Ivory Coast Tribal Lands
