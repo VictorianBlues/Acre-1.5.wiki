@@ -16,15 +16,23 @@ Carpathian Enclave(?) (Ruled by the dragon "Całożerca")
 
 **South East Asia War Zone :**
 
-Rangoon
+Burma
 
-Bangkok
+Shan State
 
-Hanoi
+Thailand
 
-Phnom Pehn (Cambodia?)
+Cambodia
 
-Vientiane
+Vietnam
+
+Laos (Colony of Vietnam)
+
+Kashin State
+
+Pattani Islamic Republic
+
+Naga Kingdom
 
 **Pacific Island Nations:**
 
@@ -37,3 +45,15 @@ Nauru Protectorate
 **India:**
 
 Khalistan
+
+**Middle East:**
+
+West Turkey (Secular Republic of Turkey)
+
+East Turkey
+
+Lebanon (Conquered by Syria in 2063?)
+
+Afghanistan
+
+Commonwealth of Turkestan
