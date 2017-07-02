@@ -1,8 +1,10 @@
-**German Countries in a faction :**
+**Europe:**
 
 Black Forest Troll Kingdom- State ID 50 (Added)
 
 Berlin/ East Berlin? (Scrapped, Technically)
+
+Małopolska Free Trade Zone (May just be an autonomous region in Poland)
 
 **African Tribes in a faction :**
 
