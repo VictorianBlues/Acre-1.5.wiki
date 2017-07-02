@@ -33,7 +33,9 @@
 
 **Pueblo** -   Sometime between 2064 and 2069, Protector-General Saito was overthrown through the combined efforts of Ares Macrotechnology and Mothers of Metahumans. Following his downfall, the Protectorate once again became the California Free State. However, during that same period the Pueblo Corporate Council expanded its possession of the state north into the Central Valley. **(Event)**
 
-**Indonesia-** Indonesia is a failed state under a provisional government. Their focus tree and events will focus on rebuilding the government and taking back the rest of Indonesia.
+**Indonesia** - Indonesia is a failed state under a provisional government. Their focus tree and events will focus on rebuilding the government and taking back the rest of Indonesia.
+
+**Ningxia** - In 2064, there were reports of large areas of the northern provinces undergoing accelerated desertification and unusual background count. Local rumor blames the huangren (desert people), individuals seen wandering the once-fertile wastes. These huangren are protected by disfigured desert spirits which attack any who approach them, which feeds speculation that they are toxic desert shamans. **(Event)**
 
 **(Event)** In 2062, the Emperor of Japan rescinded the Yomi Island Decree, and the Huk liberated the island to begin their revolution in the Philippines, freeing thousands of metahumans. The Huk resistance established their base on Yomi Island, both as a practical and a symbolic gesture.
 
