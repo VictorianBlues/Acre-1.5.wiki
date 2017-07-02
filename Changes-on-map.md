@@ -3,7 +3,7 @@
 
 **Iran** - Capital is Esfahan
 
-**Henan ** - Capital is Xi'an
+**Henan** - Capital is Xi'an
 
 **Korea** - The Seoul-Incheon Megaplex (SIM) is the capital of Korea with about 30 million inhabitants.
 
