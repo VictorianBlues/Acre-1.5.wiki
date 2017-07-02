@@ -34,6 +34,6 @@ Free Tahitian League of Polynesia
 
 Nauru Protectorate
 
-**India**
+**India:**
 
 Khalistan
