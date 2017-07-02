@@ -12,8 +12,6 @@ Free Republic of Poland (Located in Lower Silesia; in civil war with Poland)
 
 Carpathian Enclave(?) (Ruled by the dragon "Całożerca")
 
-**African Tribes in a faction :**
-
 **South East Asia War Zone :**
 
 Burma
