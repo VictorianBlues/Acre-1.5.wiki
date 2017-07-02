@@ -56,4 +56,4 @@ Lebanon (Conquered by Syria in 2063?)
 
 Afghanistan
 
-Commonwealth of Turkestan
+Commonwealth of Turkestan (Added; Replaced Kazakhstan)
