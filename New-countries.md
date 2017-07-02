@@ -6,6 +6,10 @@ Berlin/ East Berlin? (Scrapped, Technically)
 
 Małopolska Free Trade Zone (May just be an autonomous region in Poland)
 
+Tricity (An independent city in Northern Poland; became free during the civil war)
+
+Free Republic of Poland (Located in Lower Silesia; in civil war with Poland)
+
 Carpathian Enclave(?) (Ruled by the dragon "Całożerca")
 
 **African Tribes in a faction :**
