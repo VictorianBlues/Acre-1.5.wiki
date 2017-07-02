@@ -52,8 +52,6 @@
 **(Event)** Daiatsu, Inc.  a global specialist in hydraulic systems and heavy industrial machinery, headquartered in Osaka, Japan. Well known for mining and land-clearance heavy machinery. Sued in 2060's for a deadly landslide in Indonesia caused by negligent earthworks operations.
 ## Ideas
 
-**Wastelands-** Chicago, SOX, Kashmir, Scotland, Tai-Hei Mountain Range
-
  - Give Anarchist countries no cores on their land and a focus tree to pick someone to organize them
 
  - Make the great wall of china either forts or a focus tree to make first if those countries repair it
