@@ -10,9 +10,19 @@ Tricity (An independent city in Northern Poland; became free during the civil wa
 
 Free Republic of Poland (Located in Lower Silesia; in civil war with Poland)
 
-Carpathian Enclave(?) (Ruled by the dragon "Całożerca")
+Carpathian Enclave (Ruled by the dragon "Całożerca")
 
 Corsica
+
+Sarajevo Enclave (Replaced Bosnia)
+
+Dinaric Collective
+
+Serbian Republic of Srebrenica
+
+Kosovo
+
+Montenegro
 
 **South East Asia War Zone :**
 
