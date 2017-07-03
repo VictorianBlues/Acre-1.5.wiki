@@ -42,6 +42,8 @@
     - Starting Scenario - 2062 - Poland is a puppet of Russia and is in civil war against the Free Republic of Poland
 
 **Quebec-** Quebec Unite is an organization that seeks to unite with UCAS. (Could be a focus tree) "Awakening of the Bear" is a open border movement that freed Quebec from isolation in 2062. (Could be a country modifier)
+
+**Switzerland-** A modifier showing the political tension between the SEG and CSF; a focus tree could help fix the tension.
 ## Events:
 **(Event)** The Crash 2.0
 
