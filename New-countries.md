@@ -77,6 +77,22 @@ Kenya
 Sheba (Independent in the 2070s)
 
 Kingdoms of Nigeria (A Faction of many smaller countries)
+ - Hausa
+ - Kanuri
+ -Bokobaru
+ -Nupe
+ -Abuja
+ -Tarok
+ -Ful
+ -Gbaya
+ -Tiv
+ -Igbo
+ -Yoruba
+ -Edo
+ -Ekoi
+ -Tikar
+ -Fang
+
 
 Angola
 
