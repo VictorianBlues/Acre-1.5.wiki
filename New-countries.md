@@ -4,8 +4,6 @@ Black Forest Troll Kingdom- State ID 50 (Added)
 
 Berlin/ East Berlin? (Scrapped, Technically)
 
-Małopolska Free Trade Zone (May just be an autonomous region in Poland)
-
 Tricity (An independent city in Northern Poland; became free during the civil war)
 
 Free Republic of Poland (Located in Lower Silesia; in civil war with Poland)
@@ -46,7 +44,7 @@ Naga Kingdom
 
 **Pacific Island Nations:**
 
-Melanesian Coalition (Added; replace Solomon Islands
+Melanesian Coalition (Added; Replaced Solomon Islands)
 
 Free Tahitian League of Polynesia
 
@@ -93,7 +91,6 @@ _Kingdoms of Nigeria (A Faction of many smaller countries)_
  - Tikar
  - Fang
 
-
 Angola
 
 Kingdom of Benin
@@ -106,4 +103,4 @@ Mauritania
 
 Anyi Territories
 
-(The Rest of Africa is part of the Congo and Ivory Coast Tribal Lands
+(The Rest of Africa is part of the Congo and Ivory Coast Tribal Lands)
