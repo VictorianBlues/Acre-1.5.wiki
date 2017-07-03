@@ -43,6 +43,8 @@
 
 **Quebec-** Quebec Unite is an organization that seeks to unite with UCAS. (Could be a focus tree) "Awakening of the Bear" is a open border movement that freed Quebec from isolation in 2062. (Could be a country modifier)
 ## Events:
+**(Event)** The Crash 2.0
+
 **(Event)** - In June of 2062, a "city" was found by high-resolution radar in the Bently Subglacial Trench. 
 
 **(Event)** In 2062, the Emperor of Japan rescinded the Yomi Island Decree, and the Huk liberated the island to begin their revolution in the Philippines, freeing thousands of metahumans. The Huk resistance established their base on Yomi Island, both as a practical and a symbolic gesture.
