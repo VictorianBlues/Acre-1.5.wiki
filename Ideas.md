@@ -46,6 +46,8 @@
 **Switzerland-** A modifier showing the political tension between the SEG and CSF; a focus tree could help fix the tension.
 
 **Tibet-** In 2063 the magical barrier around Tibet weakens and becomes more permeable; the original military dictator, Shin Qao Hien, sends scouts through the barrier into Tibet. (Could be events)
+
+**Tir Tairngire-** In 2064 the New Revolution group successfully overthrow the autocratic monarchy and establish a democratic form of government.
 ## Events:
 **(Event)** The Crash 2.0
 
