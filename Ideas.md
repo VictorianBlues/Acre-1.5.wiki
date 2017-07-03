@@ -44,6 +44,8 @@
 **Quebec-** Quebec Unite is an organization that seeks to unite with UCAS. (Could be a focus tree) "Awakening of the Bear" is a open border movement that freed Quebec from isolation in 2062. (Could be a country modifier)
 
 **Switzerland-** A modifier showing the political tension between the SEG and CSF; a focus tree could help fix the tension.
+
+**Tibet-** In 2063 the magical barrier around Tibet weakens and becomes more permeable; the original military dictator, Shin Qao Hien, sends scouts through the barrier into Tibet. (Could be events)
 ## Events:
 **(Event)** The Crash 2.0
 
