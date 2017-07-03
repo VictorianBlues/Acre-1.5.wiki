@@ -46,7 +46,7 @@ Naga Kingdom
 
 **Pacific Island Nations:**
 
-Melanesian Coalition
+Melanesian Coalition (Added; replace Solomon Islands
 
 Free Tahitian League of Polynesia
 
