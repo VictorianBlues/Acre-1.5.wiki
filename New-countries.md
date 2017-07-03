@@ -76,7 +76,7 @@ Kenya
 
 Sheba (Independent in the 2070s)
 
-Kingdoms of Nigeria (A Faction of many smaller countries)
+_Kingdoms of Nigeria (A Faction of many smaller countries)_
  - Hausa
  - Kanuri
  - Bokobaru
