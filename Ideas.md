@@ -48,6 +48,10 @@
 **Tibet-** In 2063 the magical barrier around Tibet weakens and becomes more permeable; the original military dictator, Shin Qao Hien, sends scouts through the barrier into Tibet. (Could be events)
 
 **Tir Tairngire-** In 2064 the New Revolution group successfully overthrow the autocratic monarchy and establish a democratic form of government.
+**Asante + Asamando** - 2062
+In May, the Government of the Asante Nation declares that it has dismantled a traffic in human flesh with Asamando . This traffic posed a serious problem with shedims . Shortly afterwards the two nations entered the war.
+In November, the armies of the Asante Nation and Asamando withdraw to their borders without explanation. **(Events)**
+
 ## Events:
 **(Event)** The Crash 2.0
 
