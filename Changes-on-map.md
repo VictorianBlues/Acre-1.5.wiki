@@ -1,5 +1,4 @@
 # Borders
-**Italy** - Capital is San Marino
 
 **Iran** - Capital is Esfahan
 
