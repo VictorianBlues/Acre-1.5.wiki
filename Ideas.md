@@ -1,5 +1,7 @@
 # Country Focuses/events/National spirit
 
+**Fanti Territories** - Women and girls are essentially equal in the Fanti. While married women and young children usually stay ashore, unmarried women and girls aged 14 or over can go on a voyage, fighting as self-confidently as their male relatives, and even have the chance to rise to officers and captains. **(National spirit - Recruit-able population)**
+
 **Iran-** Afghanistan is the cesspool of Asia. Each city is controlled by its own warlord. The capital city Kabul is run by the Mafia which seems to be taking orders from Saeder-Krupp. **(Event-Warlord troubles)**
 
 **Algerian Theocracy-** A Note on Algerian Ethnic Groups: almost all Algerians are Berber in origin, not Arab; the minority who identify themselves as Berber live mostly in the mountainous region of Kabylie east of Algeirs; the Berbers are also Muslim but identify with their Berber rather than Arab cultural heritage; Berbers have long agitated, sometimes violently, for autonomy; the government is unlikely to grant autonomy but has offered to begin sponsoring teaching Berber language in schools. **(Focus-Autonomy for Berbers)**
