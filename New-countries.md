@@ -2,6 +2,7 @@
  - Hausa
  - Kanuri
  - Bokobaru
+ - Bokyi
  - Nupe
  - Abuja
  - Tarok
