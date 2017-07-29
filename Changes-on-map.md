@@ -27,7 +27,7 @@ Taiwan- Split Zhejiang between Taiwan and Canton
 
 **Philippines** - > Prefecture of the Philippine Islands
 ### Technical Changes
-
+ - City of santiago of spain has been submerged
  - Kamchatka Peninsula is now a island; made up by a single state mechanically
  - Each German State that makes up the AGS is its own state mechanically
  - The three Cantons of Switzerland will be states
