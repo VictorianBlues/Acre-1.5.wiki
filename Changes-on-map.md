@@ -39,7 +39,7 @@ This law has classified the country into 4 distinct types of areas: urban areas 
 - - **Toxic zones**
 There are six main areas: the Irradiated Zone of Scotland , the Toxic Fringe Area of ​​Scotland , the Toxic Zone of the North , the Toxic Fringe Zone of Yorkshire , the Peat Bogs and the Irradiated Zone of Kent.
 
-- - - **Wilderness**
+    - **Wilderness**
 English areas  : limited to a few regions of Cornwall with heaths rich in magical sites but infested with dogs of hell and bogies .
 Wildlands of Scotland  : the Highlands.
 Areas Welsh are the least wild of three and include Snowdonia and the Land of the Dragon (where lives Rhonabwy and swarming wyverns and drakes of fire ).
