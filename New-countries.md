@@ -1,3 +1,6 @@
+**Europe**
+Nice
+
 **Kingdoms of Nigeria (A Faction of many smaller countries)**
  - Hausa
  - Kanuri
