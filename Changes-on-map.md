@@ -33,12 +33,11 @@ Taiwan- Split Zhejiang between Taiwan and Canton
  - The three Cantons of Switzerland will be states
  - **Wastelands-** Chicago, SOX, Kashmir, Scotland, Tai-Hei Mountain Range, Suwałki/Mazury Region, GeMiTo
 
-1.  **England,** **The Zone Act**
+**England,** **The Zone Act**
 This law has classified the country into 4 distinct types of areas: urban areas (the metroplexes ) bringing together 82% of the population, living areas (agriculture and tourism) which lies 16% of the population, wilderness areas (dangerous by their Fauna and flora) and toxic areas (contaminated by various ecological disasters). The latter two were declared "unsuitable for the metahuman habitation" but 2% of the population still lives there
-2. **Toxic zones**
+**Toxic zones**
 There are six main areas: the Irradiated Zone of Scotland , the Toxic Fringe Area of ​​Scotland , the Toxic Zone of the North , the Toxic Fringe Zone of Yorkshire , the Peat Bogs and the Irradiated Zone of Kent .
-
-3. **Wilderness**
+**Wilderness**
 English areas  : limited to a few regions of Cornwall with heaths rich in magical sites but infested with dogs of hell and bogies .
 Wildlands of Scotland  : the Highlands.
 Areas Welsh are the least wild of three and include Snowdonia and the Land of the Dragon (where lives Rhonabwy and swarming wyverns and drakes of fire ).
