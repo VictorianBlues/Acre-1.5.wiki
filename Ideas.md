@@ -72,6 +72,8 @@ In November, the armies of the Asante Nation and Asamando withdraw to their bord
 **(Event)** 2064: The Canton Confederation grants permission to Wuxing to conduct undersea exploration offshore from the Paracel Islands. While there, Wuxing discovers that Shiawase is present conducting undersea mining of manganese nodules, with rights granted from Vietnam. Wuxing files a grievance in Admiralty Court. The Confederation deploys warships into the area as a show of intimidation against Shiawase and the Vietnamese.
 
 **(Event)** Daiatsu, Inc.  a global specialist in hydraulic systems and heavy industrial machinery, headquartered in Osaka, Japan. Well known for mining and land-clearance heavy machinery. Sued in 2060's for a deadly landslide in Indonesia caused by negligent earthworks operations.
+
+**(Event)** 2065, Israel grants Palestine Independance
 ### Ideas:
 
  - Give Anarchist countries no cores on their land and a focus tree to pick someone to organize them
